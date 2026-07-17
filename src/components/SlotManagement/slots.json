@@ -1,0 +1,40 @@
+{
+  "slots": [
+    {
+      "maxQty": 4,
+      "minQty": 1,
+      "description": "Health and Supplementation",
+      "type": "Health",
+      "products": [
+        {"name": "Plain Digest™ Scrub Buah Esgorot de Fiber Acorn Incredible", "sku": "10N906", "qty": 5, "price": 36.00},
+        {"name": "Produkti", "sku": "12087ICO", "qty": 3, "price": 250.00},
+        {"name": "Shimmalty Advanced™", "sku": "11708SCO", "qty": 7, "price": 138.50},
+        {"name": "Omega 3 Plus 90", "sku": "AB09CO", "qty": 4, "price": 134.70}
+      ]
+    },
+      {
+        "maxQty": 10,
+        "minQty": 2,
+        "description": "Health and Supplementation",
+        "type": "Health",
+        "products": [
+          {"name": "Plain Digest™ Scrub Buah Esgorot de Fiber Acorn Incredible", "sku": "10N906", "qty": 5, "price": 36.00},
+          {"name": "Produkti", "sku": "12087ICO", "qty": 3, "price": 250.00},
+          {"name": "Shimmalty Advanced™", "sku": "11708SCO", "qty": 7, "price": 138.50},
+          {"name": "Omega 3 Plus 90", "sku": "AB09CO", "qty": 4, "price": 134.70}
+        ]
+      },
+      {
+        "maxQty": 10,
+        "minQty": 2,
+        "description": "Health and Supplementation",
+        "type": "Health",
+        "products": [
+          {"name": "Plain Digest™ Scrub Buah Esgorot de Fiber Acorn Incredible", "sku": "10N906", "qty": 5, "price": 36.00},
+          {"name": "Produkti", "sku": "12087ICO", "qty": 3, "price": 250.00},
+          {"name": "Shimmalty Advanced™", "sku": "11708SCO", "qty": 7, "price": 138.50},
+          {"name": "Omega 3 Plus 90", "sku": "AB09CO", "qty": 4, "price": 134.70}
+        ]
+      }
+  ]
+}     

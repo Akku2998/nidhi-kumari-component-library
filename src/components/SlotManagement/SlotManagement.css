@@ -1,0 +1,223 @@
+/* SlotManagement styles */
+.sm-root {
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    "Helvetica Neue",
+    Arial;
+  padding: 20px;
+  background: #f5f5f5;
+  min-height: 100vh;
+}
+
+.sm-header {
+  margin-bottom: 24px;
+}
+
+.sm-title {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 600;
+  color: #333;
+}
+
+.sm-table-wrapper {
+  background: #fff;
+  border-radius: 4px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  margin-bottom: 24px;
+}
+
+.sm-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.sm-table th {
+  background: #2c3e50;
+  color: #fff;
+  text-align: left;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 12px 12px;
+  border: none;
+}
+
+.sm-slot-header-row {
+  background: #f0f0f0;
+  border-top: 2px solid #ddd;
+  border-bottom: 1px solid #ddd;
+}
+
+.sm-slot-header-cell {
+  padding: 14px 12px;
+  font-size: 12px;
+}
+
+.sm-slot-header-content {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.sm-slot-name {
+  font-weight: 600;
+  color: #333;
+  font-size: 13px;
+}
+
+.sm-slot-constraints {
+  font-size: 11px;
+  color: #666;
+  background: #e8e8e8;
+  padding: 4px 8px;
+  border-radius: 3px;
+}
+
+.sm-slot-status {
+  font-size: 11px;
+  color: #2f7d32;
+  background: #e8f5e9;
+  padding: 4px 8px;
+  border-radius: 3px;
+}
+
+.sm-slot-status.is-full {
+  color: #b42318;
+  background: #fef3f2;
+}
+
+.sm-table td {
+  padding: 12px;
+  font-size: 12px;
+  border-bottom: 1px solid #f5f5f5;
+  color: #333;
+}
+
+.sm-table tbody tr:not(.sm-slot-header-row):hover {
+  background: #f9f9f9;
+}
+
+.sm-checkbox-col {
+  width: 40px;
+  text-align: center;
+  padding: 12px;
+}
+
+.sm-checkbox-col input {
+  cursor: pointer;
+  width: 18px;
+  height: 18px;
+}
+
+/* Stepper styles */
+.sm-stepper {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.sm-stepper-btn {
+  background: transparent;
+  border: none;
+  padding: 6px 8px;
+  cursor: pointer;
+  font-size: 12px;
+  line-height: 1;
+  color: #666;
+  transition: background 0.2s;
+}
+
+.sm-stepper-btn:hover {
+  background: #f0f0f0;
+}
+
+.sm-stepper-btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.sm-stepper-input {
+  min-width: 35px;
+  text-align: center;
+  padding: 4px 4px;
+  border: none;
+  font-size: 12px;
+  background: transparent;
+  outline: none;
+}
+
+.sm-stepper-input::-webkit-outer-spin-button,
+.sm-stepper-input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.sm-stepper-input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+/* Selection info */
+.sm-selection-info {
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 20px;
+  padding: 12px 0;
+  text-align: center;
+}
+
+/* Footer buttons */
+.sm-footer {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: #fff;
+  border-radius: 4px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.sm-btn {
+  padding: 10px 32px;
+  font-size: 14px;
+  font-weight: 600;
+  border: 2px solid transparent;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-width: 120px;
+}
+
+.sm-btn-secondary {
+  background: transparent;
+  color: #333;
+  border: 2px solid #d4d4d4;
+}
+
+.sm-btn-secondary:hover {
+  border-color: #999;
+  color: #000;
+}
+
+.sm-btn-primary {
+  background: #f5a623;
+  color: #fff;
+  border-color: #f5a623;
+}
+
+.sm-btn-primary:hover {
+  background: #e08e1d;
+  border-color: #e08e1d;
+}
+
+.sm-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

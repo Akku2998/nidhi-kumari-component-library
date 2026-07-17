@@ -1,0 +1,38 @@
+.checkbox-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.full-width {
+  width: 100%;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  cursor: pointer;
+
+  font-size: 14px;
+}
+
+.checkbox-input {
+  width: 16px;
+  height: 16px;
+
+  cursor: pointer;
+}
+
+.checkbox-helper {
+  font-size: 12px;
+  color: #666;
+  margin-left: 24px;
+}
+
+.checkbox-error {
+  font-size: 12px;
+  color: red;
+  margin-left: 24px;
+}

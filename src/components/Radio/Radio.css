@@ -1,0 +1,35 @@
+.radio-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.full-width {
+  width: 100%;
+}
+
+.radio-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.radio-input {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.radio-helper {
+  font-size: 12px;
+  color: #666;
+  margin-left: 24px;
+}
+
+.radio-error {
+  font-size: 12px;
+  color: red;
+  margin-left: 24px;
+}
